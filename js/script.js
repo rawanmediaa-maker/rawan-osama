@@ -6,8 +6,8 @@ document.addEventListener('DOMContentLoaded', () => {
        ========================================================================== */
     const translations = {
         en: {
-            logoText: "RAWAN BUSINESS",
-            pageTitle: "Rawan Business | Portfolio",
+            logoText: "BYRAWAN.AI",
+            pageTitle: "BYRAWAN.AI | Portfolio",
             metaDesc: "Rawan Osama is a visual designer specializing in brand identity and AI-powered storytelling.",
             navAbout: "About",
             navWork: "Selected Works",
@@ -130,11 +130,11 @@ document.addEventListener('DOMContentLoaded', () => {
             contactDesc: "Let's collaborate to translate your brand's essence into a compelling digital and print reality.",
             btnStartConv: "Start a Conversation",
             footerTagline: "Visual Identity & AI Motion",
-            copyright: "Rawan Business. All rights reserved."
+            copyright: "BYRAWAN.AI. All rights reserved."
         },
         ar: {
-            logoText: "روان بيزنس",
-            pageTitle: "Rawan Business | Portfolio",
+            logoText: "BYRAWAN.AI",
+            pageTitle: "BYRAWAN.AI | Portfolio",
             metaDesc: "روان أسامة مصممة بصرية متخصصة في هوية العلامة التجارية وسرد القصص بالذكاء الاصطناعي.",
             navAbout: "عني",
             navWork: "الأعمال المختارة",
@@ -257,11 +257,11 @@ document.addEventListener('DOMContentLoaded', () => {
             contactDesc: "دعنا نتعاون لترجمة جوهر علامتك التجارية إلى واقع رقمي ومطبوع مقنع.",
             btnStartConv: "ابدأ محادثة",
             footerTagline: "الهوية البصرية والحركة بالذكاء الاصطناعي",
-            copyright: "روان بيزنس. جميع الحقوق محفوظة."
+            copyright: "BYRAWAN.AI. جميع الحقوق محفوظة."
         },
         tr: {
-            logoText: "RAVAN BUSINESS",
-            pageTitle: "Ravan Business | Portfolio",
+            logoText: "BYRAVAN.AI",
+            pageTitle: "BYRAVAN.AI | Portfolio",
             metaDesc: "Ravan Osama, marka kimliği ve yapay zeka destekli hikaye anlatımı konusunda uzmanlaşmış bir görsel tasarımcıdır.",
             navAbout: "Hakkımda",
             navWork: "Seçili Çalışmalar",
@@ -385,7 +385,7 @@ document.addEventListener('DOMContentLoaded', () => {
             contactDesc: "Markanızın özünü etkileyici bir dijital ve basılı gerçekliğe dönüştürmek için işbirliği yapalım.",
             btnStartConv: "Bir Sohbet Başlatın",
             footerTagline: "Görsel Kimlik & Yapay Zeka Hareketi",
-            copyright: "Ravan Business. Tüm hakları saklıdır."
+            copyright: "BYRAVAN.AI. Tüm hakları saklıdır."
         }
     };
 
@@ -415,7 +415,7 @@ document.addEventListener('DOMContentLoaded', () => {
             htmlElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
 
             // Update document title and meta description safely
-            document.title = translations[lang].pageTitle || "Rawan Business";
+            document.title = translations[lang].pageTitle || "BYRAWAN.AI";
             const metaDescription = document.querySelector('meta[name="description"]');
             if (metaDescription && translations[lang].metaDesc) {
                 metaDescription.setAttribute('content', translations[lang].metaDesc);
